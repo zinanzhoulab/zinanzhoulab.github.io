@@ -1,3 +1,46 @@
+- title: Zinan Presents Grand Rounds in the UChicago Department of Neurology
+  date: 2026-12-18
+  tags: event
+
+- title: Ishan Kumar Joins the Zhou Lab as a Research Assistant. Welcome, Ishan!
+  date: 2026-11-11
+  tags: team
+
+- title: Zinan Named Neubauer Family Assistant Professor at UChicago
+  date: 2026-11-02
+  tags: announcement
+
+- title: Zinan Gives a Seminar at the UChicago Neuroscience Institute
+  date: 2026-10-27
+  tags: event
+
+- title: Zinan Presents at the International Conference on Frontotemporal Dementias (<strong><em>ISFTD</em></strong> 2026)
+  date: 2026-10-10
+  tags: conference
+
+- title: Zinan Is Inducted as a Safadi Faculty Scholar at UChicago
+  date: 2026-10-07
+  tags: announcement
+  photos:
+    - src: images/news/2026-safadi-faculty-scholar.png
+      alt: Zinan Zhou receiving a glass award at the Safadi Faculty Scholar induction at UChicago
+      width: 1536
+      height: 1024
+
+- title: Zhou Lab Attends the UChicago Neuroscience Retreat
+  date: 2026-09-17
+  tags: [event, lab-life]
+  excerpt: Zinan presented the lab's research at the UChicago Neuroscience Retreat.
+  photos:
+    - src: images/news/2026-neuroscience-retreat-group.jpg
+      alt: Three Zhou Lab members beside the yellow UChicago Neuroscience banner
+      width: 1339
+      height: 1279
+    - src: images/news/2026-neuroscience-retreat-talk.jpg
+      alt: Zinan presenting a slide on somatic mutations in the brain
+      width: 1279
+      height: 1637
+
 - title: Zinan Invited to Speak at the Gordon Research Conference on Neurobiology of Brain Disorders
   date: 2026-08-04
   tags: conference

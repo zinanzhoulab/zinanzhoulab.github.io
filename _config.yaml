@@ -39,6 +39,11 @@ collections:
   # generate page for each member
   members:
     output: true
+    order:
+      - zinan-zhou.md
+      - xun-qiu.md
+      - yongchang-zhu.md
+      - ishan-kumar.md
   # generate page for each post
   posts:
     output: true

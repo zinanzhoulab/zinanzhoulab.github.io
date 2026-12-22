@@ -17,6 +17,8 @@
   {% if years.size > 1 %}
     {{--}}<h3 id="{{ year.name }}">{{ year.name }}</h3>
     {% assign data = data | sort: "date" | reverse %}
+  {% elsif include.sort_by %}
+    {% assign data = data | sort: include.sort_by %}
   {% endif %}
 
   {% for d in data %}
@@ -42,6 +44,7 @@
       link=d.link
       lookup=d.lookup
       name=d.name
+      photos=d.photos
       publisher=d.publisher
       redirect=d.redirect
       repo=d.repo

@@ -38,6 +38,8 @@
     <div class="post-excerpt-text">
       {% if url and url != "" %}
         <a href="{{ url }}" class="post-excerpt-title">{{ title }}</a>
+      {% elsif post.photos.size > 0 %}
+        <a href="{{ post.photos.first.src | relative_url | escape }}" class="post-excerpt-title" data-gallery-title>{{ title }}</a>
       {% else %}
         <span class="post-excerpt-title">{{ title }}</span>
       {% endif %}
@@ -62,7 +64,36 @@
         | strip_newlines
         | regex_strip
       %}
-      {% if excerpt and excerpt != "" %}
+      {% if post.photos.size > 0 %}
+        <div class="news-photos" data-search="{{ excerpt | escape }}">
+          {% for photo in post.photos %}
+            {% assign src = photo.src | relative_url | escape %}
+            <a href="{{ src }}" aria-label="Enlarge photo: {{ photo.alt | escape }}">
+              <img
+                src="{{ src }}"
+                alt="{{ photo.alt | escape }}"
+                width="{{ photo.width }}"
+                height="{{ photo.height }}"
+                loading="lazy"
+              >
+            </a>
+          {% endfor %}
+
+          <dialog class="news-photo-viewer" aria-label="{{ title | strip_html | escape }}">
+            <button type="button" class="photo-close" aria-label="Close photo">&times;</button>
+            {% if excerpt and excerpt != "" %}
+              <p>{{ excerpt | escape }}</p>
+            {% endif %}
+            {% if post.photos.size > 1 %}
+              <div class="photo-navigation">
+                <button type="button" aria-label="Previous photo" data-step="-1">&#8592;</button>
+                <span aria-live="polite"></span>
+                <button type="button" aria-label="Next photo" data-step="1">&#8594;</button>
+              </div>
+            {% endif %}
+          </dialog>
+        </div>
+      {% elsif excerpt and excerpt != "" %}
         <p data-search="{{ search }}">
           {{ excerpt }}
         </p>

@@ -18,9 +18,15 @@ undergrad:
   icon: fa-solid fa-user-graduate
   description: Undergraduate Student
 
+undergraduate-researcher:
+  description: Undergraduate Researcher
+
 research-analyst:
   icon: fa-solid fa-chart-line
   description: Research Analyst
+
+research-assistant:
+  description: Research Assistant
 
 programmer:
   icon: fa-solid fa-code
